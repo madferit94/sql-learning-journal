@@ -10,6 +10,7 @@ The focus is learning to turn a question into a query, understand the unit of ea
 
 | Day | Topic | Korean | English | SQL |
 | --- | --- | --- | --- | --- |
+| 33 | Football across three leagues: team profiles, league averages, and squad value | [한글](til/ko/day33.md) | [English](til/en/day33.md) | [Queries](sql/day33.sql) |
 | 32 | General hospital records: LEFT JOIN, citywide shares, and running totals | [한글](til/ko/day32.md) | [English](til/en/day32.md) | [Queries](sql/day32.sql) |
 | 31 | Healthcare facility records, missing IDs, and specialty shares | [한글](til/ko/day31.md) | [English](til/en/day31.md) | [Queries](sql/day31.sql) |
 | 30 | Stock prices: next-session comparisons and moving averages | [한글](til/ko/day30.md) | [English](til/en/day30.md) | [Queries](sql/day30.sql) |
@@ -50,9 +51,9 @@ The focus is learning to turn a question into a query, understand the unit of ea
 - RANK and PARTITION BY for overall and within-team rankings.
 - Row grain, join keys, NULL treatment, denominators, team changes and metric interpretation.
 
-The journal contains 26 sessions and 139 final recorded queries (including the Day24 correction example).
+The journal contains 33 sessions and 172 final recorded queries (including the Day24 correction example).
 
-Solutions are written directly; AI is used for grading and feedback on mistakes.
+The journal records SQL solutions and execution results.
 
 ## Data and execution
 

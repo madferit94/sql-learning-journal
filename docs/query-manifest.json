@@ -1203,5 +1203,45 @@
     "query_sha256": "b04ff4c44b61f2b90d5984cf7c610c9f9a95c544d1477982b66483d9aa2d15aa",
     "status": "recorded_final_with_scoped_mysql_audit",
     "audit": "2026-11-27"
+  },
+  {
+    "day": 33,
+    "exercise": 1,
+    "original_question_case": "1",
+    "query_sha256": "6aeea6c27d0059fef88837281ead3edc43ddfc097e849dd04290a64f22ea2116",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-10"
+  },
+  {
+    "day": 33,
+    "exercise": 2,
+    "original_question_case": "2",
+    "query_sha256": "0a87d0a8821ef03ff8e8c89844e0b8391f75d89dbd1d358592a807fc6e9480c1",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-10"
+  },
+  {
+    "day": 33,
+    "exercise": 3,
+    "original_question_case": "3",
+    "query_sha256": "bdc712d43492e7fd059e391b00cfcd9322ef371e79bfd52db179b264e2ded29f",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-10"
+  },
+  {
+    "day": 33,
+    "exercise": 4,
+    "original_question_case": "4",
+    "query_sha256": "362beb00fe9be6d6a54c79aa30f87455059338dd0640aedf34dfdcde644764f4",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-10"
+  },
+  {
+    "day": 33,
+    "exercise": 5,
+    "original_question_case": "5",
+    "query_sha256": "99093a56f834fce664ac3ec2e3a76cd918564a5e4f414ec668ebd832c4631295",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-10"
   }
 ]

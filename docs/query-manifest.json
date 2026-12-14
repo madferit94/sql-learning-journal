@@ -1243,5 +1243,21 @@
     "query_sha256": "99093a56f834fce664ac3ec2e3a76cd918564a5e4f414ec668ebd832c4631295",
     "status": "recorded_final_with_scoped_mysql_audit",
     "audit": "2026-12-10"
+  },
+  {
+    "day": 34,
+    "exercise": 1,
+    "original_question_case": "1",
+    "query_sha256": "a7edb4f40448064e85298b1c61c8a2a6c7dfd1358c562b398fadf8cea89e903f",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-14"
+  },
+  {
+    "day": 34,
+    "exercise": 2,
+    "original_question_case": "2",
+    "query_sha256": "67c7bf31f2d95b7532119910fb2f314b06d584e38dc638b9435f20d45b645f98",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-14"
   }
 ]

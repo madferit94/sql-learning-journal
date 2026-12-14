@@ -2,8 +2,8 @@
   "audit_date": "2026-11-02",
   "mysql_version": "8.4.11",
   "only_full_group_by": true,
-  "queries_checked": 172,
-  "passed": 172,
+  "queries_checked": 174,
+  "passed": 174,
   "failed": 0,
   "recorded_outputs_preserved": true,
   "checks": [
@@ -2778,6 +2778,44 @@
       "error": "",
       "scope": "papo_study",
       "audit_date": "2026-12-10",
+      "mysql_version": "8.4.11"
+    },
+    {
+      "day": 34,
+      "exercise_index": 1,
+      "query_sha256": "a7edb4f40448064e85298b1c61c8a2a6c7dfd1358c562b398fadf8cea89e903f",
+      "ok": true,
+      "rows": 60,
+      "columns": [
+        "league",
+        "team",
+        "match_count",
+        "total_shots_against",
+        "total_xga"
+      ],
+      "error": "",
+      "scope": "papo_study",
+      "audit_date": "2026-12-14",
+      "mysql_version": "8.4.11"
+    },
+    {
+      "day": 34,
+      "exercise_index": 2,
+      "query_sha256": "67c7bf31f2d95b7532119910fb2f314b06d584e38dc638b9435f20d45b645f98",
+      "ok": true,
+      "rows": 60,
+      "columns": [
+        "league",
+        "team",
+        "match_count",
+        "total_shots_against",
+        "total_xga",
+        "shots_allowed_per_match",
+        "xga_per_match"
+      ],
+      "error": "",
+      "scope": "papo_study",
+      "audit_date": "2026-12-14",
       "mysql_version": "8.4.11"
     }
   ],

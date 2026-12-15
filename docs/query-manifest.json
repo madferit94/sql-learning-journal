@@ -1259,5 +1259,37 @@
     "query_sha256": "67c7bf31f2d95b7532119910fb2f314b06d584e38dc638b9435f20d45b645f98",
     "status": "recorded_final_with_scoped_mysql_audit",
     "audit": "2026-12-14"
+  },
+  {
+    "day": 35,
+    "exercise": 1,
+    "original_question_case": "1",
+    "query_sha256": "5003fad7a38536e2c9a21e19a0ceaea76627c4fd2e5b7e397debb55a50fda23d",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-15"
+  },
+  {
+    "day": 35,
+    "exercise": 2,
+    "original_question_case": "2",
+    "query_sha256": "67c6a925138a5139bb74c59e351b182fdfbfb4a7397d86fb0541b7057330a412",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-15"
+  },
+  {
+    "day": 35,
+    "exercise": 3,
+    "original_question_case": "3",
+    "query_sha256": "e293d55cfa8fa81358f2d1526a87a972152b94bf75e93fa8c6ba91c1496372f2",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-15"
+  },
+  {
+    "day": 35,
+    "exercise": 4,
+    "original_question_case": "4",
+    "query_sha256": "f4587fa2f7e5beee96118d0ba426a7ed4bea0e8cc54a1c6cdb82257e8a12fb5b",
+    "status": "recorded_final_with_scoped_mysql_audit",
+    "audit": "2026-12-15"
   }
 ]

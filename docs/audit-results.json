@@ -2,8 +2,8 @@
   "audit_date": "2026-11-02",
   "mysql_version": "8.4.11",
   "only_full_group_by": true,
-  "queries_checked": 174,
-  "passed": 174,
+  "queries_checked": 178,
+  "passed": 178,
   "failed": 0,
   "recorded_outputs_preserved": true,
   "checks": [
@@ -2816,6 +2816,74 @@
       "error": "",
       "scope": "papo_study",
       "audit_date": "2026-12-14",
+      "mysql_version": "8.4.11"
+    },
+    {
+      "day": 35,
+      "exercise_index": 1,
+      "query_sha256": "5003fad7a38536e2c9a21e19a0ceaea76627c4fd2e5b7e397debb55a50fda23d",
+      "ok": true,
+      "rows": 38,
+      "columns": [
+        "country",
+        "sales_amount",
+        "negative_qty_amount"
+      ],
+      "error": "",
+      "scope": "retail_study",
+      "audit_date": "2026-12-15",
+      "mysql_version": "8.4.11"
+    },
+    {
+      "day": 35,
+      "exercise_index": 2,
+      "query_sha256": "67c6a925138a5139bb74c59e351b182fdfbfb4a7397d86fb0541b7057330a412",
+      "ok": true,
+      "rows": 38,
+      "columns": [
+        "country",
+        "sales_amount",
+        "negative_qty_amount",
+        "negative_to_sale_pct"
+      ],
+      "error": "",
+      "scope": "retail_study",
+      "audit_date": "2026-12-15",
+      "mysql_version": "8.4.11"
+    },
+    {
+      "day": 35,
+      "exercise_index": 3,
+      "query_sha256": "e293d55cfa8fa81358f2d1526a87a972152b94bf75e93fa8c6ba91c1496372f2",
+      "ok": true,
+      "rows": 38,
+      "columns": [
+        "country",
+        "negative_qty_amount",
+        "all_negative_qty_amount",
+        "share_pct"
+      ],
+      "error": "",
+      "scope": "retail_study",
+      "audit_date": "2026-12-15",
+      "mysql_version": "8.4.11"
+    },
+    {
+      "day": 35,
+      "exercise_index": 4,
+      "query_sha256": "f4587fa2f7e5beee96118d0ba426a7ed4bea0e8cc54a1c6cdb82257e8a12fb5b",
+      "ok": true,
+      "rows": 25,
+      "columns": [
+        "district",
+        "clinic_count",
+        "known_open_date_count",
+        "opened_in_2025_count",
+        "opened_in_2025_pct"
+      ],
+      "error": "",
+      "scope": "health_study",
+      "audit_date": "2026-12-15",
       "mysql_version": "8.4.11"
     }
   ],
